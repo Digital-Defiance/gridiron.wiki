@@ -7,7 +7,7 @@ Oat++ is a C++ webserver/lightweight framework with a great many useful features
 ## What does the name mean?
 Grid(Network/The Internet) Iron("Big Iron"/Server/Mainframe)
 
-## What is "code-beside"
+## What is "code-beside"?
 I made it up. ASP.Net (C#.Net/VB.Net/ASP Classic) is essentially XHTML frontends with functional programming backends. In this sense, Project GridIron is much the same, but based on C++ and the [Oat++ Framework](https://oatpp.io/). Project GridIron does require some minimal boilerplate code, though the pattern will hopefully get "DRY'd up" a little more soon. Interestingly though, Project GridIron brings something I call "autonomous controls" which are <gi:Label auto="true" id="lblTest">Value</gi:Label> instances that automatically create  instances that self-register with the Page and instantly allow another place in the XHTML to reference it by its ID, all without writing any backend code at all. <%=lblTest.Text%> would be automatically replaced with "Value".
 In summation, although some minimal boiler code is required to associate a page's C++ and XHTML files, the XHTML and C++ are essentially equal partners, hence "code-beside".
 
