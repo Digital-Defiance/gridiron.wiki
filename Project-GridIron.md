@@ -23,3 +23,4 @@ Example endpoint (*the render mechanism is about to change)
     return response;
   }
 ````
+![](https://raw.githubusercontent.com/ProjectGridIron/GridIron/master/github-assets/crud-exe.png)
