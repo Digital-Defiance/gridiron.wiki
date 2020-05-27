@@ -11,7 +11,7 @@ Grid(Network/The Internet) Iron("Big Iron"/Server/Mainframe)
 I made it up. ASP.Net (C#.Net/VB.Net/ASP Classic) is essentially XHTML frontends with functional programming backends. In this sense, Project GridIron is much the same, but based on C++ and the [Oat++ Framework](https://oatpp.io/). Project GridIron does require some minimal boilerplate code, though the pattern will hopefully get "DRY'd up" a little more soon. Interestingly though, Project GridIron brings something I call "autonomous controls" which are <gi:Label auto="true" id="lblTest">Value</gi:Label> instances that automatically create  instances that self-register with the Page and instantly allow another place in the XHTML to reference it by its ID, all without writing any backend code at all. <%=lblTest.Text%> would be automatically replaced with "Value".
 In summation, although some minimal boiler code is required to associate a page's C++ and XHTML files, the XHTML and C++ are essentially equal partners, hence "code-beside".
 
-Example endpoint (*the render mechanism is about to change)
+Example endpoint boilerplate (*the render mechanism is about to change)
 ```
   ENDPOINT("GET", "/", root) {
     GridIron::Page page("crud-exe/testapp.html");
@@ -23,12 +23,14 @@ Example endpoint (*the render mechanism is about to change)
     return response;
   }
 ```
+
+"Code-Beside"
 ```
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
         "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-<html lang='en'>
+<html lang="en">
 <head>
-    <meta charset=utf-8/>
+    <meta charset="utf-8" />
     <title>GridIron Test Page</title>
 </head>
 <body bgcolor="#ffffff" text="#000000">
@@ -91,8 +93,9 @@ Example endpoint (*the render mechanism is about to change)
         <td align="left"><%=lblAutoTest.Text%></td>
     </tr>
 </table>
-<a href='swagger/ui'>Checkout Swagger-UI page</a>
+<a href="swagger/ui">Checkout Swagger-UI page</a>
 </body>
 </html>
 ```
+Sample output/test-page
 ![](https://raw.githubusercontent.com/ProjectGridIron/GridIron/master/github-assets/crud-exe.png)
