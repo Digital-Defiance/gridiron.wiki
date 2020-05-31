@@ -1,5 +1,10 @@
 # Project GridIron
-C++ XHTML "code-beside" Rendering framework with custom control classes similar to ASP.Net. Based on [Oat++](https://github.com/oatpp/oatpp) 
+C++ XHTML "code-beside" Rendering framework with custom control classes similar to ASP.Net.
+
+- GridIron itself is a self-contained rendering library with self-registering custom controls similar to ASP.NET.
+- GridIron, atop [Oat++](https://github.com/oatpp/oatpp), is a very powerful content generation engine
+- An Oat++ integration layer/wrapper library is in https://github.com/ProjectGridIron/gridiron-oatpp
+- A full GridIron+=(Oat++) stack example is in https://github.com/ProjectGridIron/gridiron-oatpp-example
 
 ## What Is It?
 Oat++ is a C++ webserver/lightweight framework with a great many useful features like routing and authentication. Project GridIron is a dynamic custom UI/tag control system a bit like the ASP.Net codebehind style and with a structure to create custom controls.
