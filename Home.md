@@ -2,7 +2,9 @@
 C++ XHTML "code-beside" Rendering framework with custom control classes similar to ASP.Net.
 
 - GridIron itself is a self-contained rendering library with self-registering custom controls similar to ASP.NET.
+- GridIron was created by Jessica Mulein in 2009 on SourceForge and was developed minimally through 2013. It was revived and retooled in May of 2020, during the COVID-19 Pandemic.
 - GridIron, atop [Oat++](https://github.com/oatpp/oatpp), is a very powerful content generation engine
+- GridIron is an entirely separate project from Oat++, though the maintainer of Oat++ has been kind enough to offer development support
 - An Oat++ integration layer/wrapper library is in https://github.com/ProjectGridIron/gridiron-oatpp
 - A full GridIron+=(Oat++) stack example is in https://github.com/ProjectGridIron/gridiron-oatpp-example
 
